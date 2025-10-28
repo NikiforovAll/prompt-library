@@ -1,1 +1,1 @@
-I want to build a web app with Next.js and shadcn/ui. The app should have a clean, modern design and be easy to navigate.
+> /speckit.constitution I want to build POC based on Next.js and Shadcn it should be simple design; use browser storage to store data and use seeded data
