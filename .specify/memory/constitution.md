@@ -36,11 +36,6 @@ Application MUST ship with meaningful seeded data demonstrating real-world usage
 
 **Rationale**: Empty state is the enemy of POC validation. Seeded data lets users experience the value proposition immediately and provides concrete examples of intended usage.
 
-### V. Incremental Feature Delivery
-Features are delivered in priority order as independently testable user stories. Each story MUST be demonstrable on its own and add clear user value. MVP is the smallest set of features that meaningfully demonstrates the core value proposition. Additional features are gated behind validation of prior work. No speculative features or "nice-to-have" additions until core value is validated.
-
-**Rationale**: POCs fail when scope expands faster than validation occurs. Incremental delivery enables rapid pivots based on user feedback and prevents overinvestment in unvalidated directions.
-
 ## Technical Constraints
 
 ### Technology Stack (Fixed)
