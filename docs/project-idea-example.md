@@ -2,19 +2,19 @@
 
 ### **What the Application Is**
 
-A web-based prompt management tool for organizing and finding AI prompts. Users store prompt templates and find them using fuzzy search and tags.
+A web-based prompt management tool for organizing and finding AI prompts. Users store prompt templates and find them using search and tags.
 
-The main page has a search bar at the top, tag filters, and prompt cards below. Users can search with partial matches and typos, or filter by tags.
+The main page has a search bar at the top, tag filters, and prompt cards below. Users can search by keywords or filter by tags.
 
 ### **Overall Structure**
 
-The page has a search bar that handles typos and partial matches. Below that are tag buttons for filtering, and then prompt cards showing title, description, and tags.
+The page has a search bar for finding prompts. Below that are tag buttons for filtering, and then prompt cards showing title, description, and tags.
 
 Search results update as users type. Clicking tags filters the prompts to show only those with that tag.
 
 ### **Core User Capabilities**
 
-Users can search for prompts with fuzzy matching - typing "analys" finds "data analysis" prompts, or "sumary" finds "summary" results.
+Users can search for prompts by keywords - typing "analysis" finds "data analysis" prompts, or "summary" finds summary-related results.
 
 Each prompt can have multiple tags. Users can add, edit, and delete tags. Clicking a tag shows all prompts with that tag.
 
@@ -22,7 +22,7 @@ Clicking a prompt card opens it for viewing and editing. Users can modify the pr
 
 ### **Common Usage Scenarios**
 
-A user types "meeting summ" and sees meeting summary templates. They click on one to open and edit it.
+A user types "meeting summary" and sees meeting summary templates. They click on one to open and edit it.
 
 Later, they click the "writing" tag to see all writing-related prompts, then select one for a blog post.
 
@@ -43,4 +43,4 @@ The seed prompts include:
 - DevOps deployment checklists (tags: "devops", "deployment", "operations")
 - Security assessment templates (tags: "security", "assessment", "compliance")
 
-This curated set allows immediate testing of fuzzy search ("retro" finds retrospective prompts) and tag filtering (clicking "documentation" shows all doc-related prompts), providing a realistic demonstration of the application's core features.
+This curated set allows immediate testing of search (finding retrospective prompts) and tag filtering (clicking "documentation" shows all doc-related prompts), providing a realistic demonstration of the application's core features.
